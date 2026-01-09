@@ -1,0 +1,16 @@
+{
+  "Patient_Name": "Janet Jones",
+  "Symptoms": [
+    "sharp pains",
+    "dull ache",
+    "neck pain"
+  ],
+  "Diagnosis": [
+    "Whiplash injury (patient-reported)"
+  ],
+  "Treatment": [
+    "physiotherapy"
+  ],
+  "Current_Status": null,
+  "Prognosis": null
+}

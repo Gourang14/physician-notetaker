@@ -1,0 +1,30 @@
+{
+  "Subjective": {
+    "Chief_Complaint": "sharp pains, dull ache, neck pain",
+    "Patient_Reported_Symptoms": [
+      "sharp pains",
+      "dull ache",
+      "neck pain"
+    ],
+    "Patient_Mood": "Anxious",
+    "Reported_Intent": "Seeking reassurance"
+  },
+  "Objective": {
+    "Physical_Exam": "Not documented in transcript",
+    "Vital_Signs": "Not documented"
+  },
+  "Assessment": {
+    "Diagnosis": [
+      "whiplash injury (patient-reported)"
+    ],
+    "Differential_Diagnosis": []
+  },
+  "Plan": {
+    "Medications": [],
+    "Therapy": [
+      "physiotherapy"
+    ],
+    "Follow_Up": "Not specified"
+  },
+  "_Notes": "Information strictly derived from transcript. No external medical knowledge inferred."
+}

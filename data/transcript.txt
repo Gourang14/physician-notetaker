@@ -1,0 +1,16 @@
+Doctor: Good morning, Janet. I see you're here for a follow-up. How have you been feeling since our last visit?
+Patient: Hi, Doctor. Honestly, I'm still feeling quite a bit of neck pain. It’s been bothering me a lot.
+Doctor: I'm sorry to hear that. Can you describe the pain? Is it sharp, dull, or throbbing?
+Patient: It's mostly a dull ache, but I get sharp pains when I turn my head quickly. It started right after the car accident last week. I think it's that whiplash injury you mentioned.
+Doctor: Yes, whiplash can be persistent. Have you been taking the ibuprofen I prescribed?
+Patient: I have, but it only helps for a few hours. I'm feeling a bit anxious that it's not getting better faster.
+Doctor: That's understandable. Recovery takes time. Aside from the pain, have you noticed any other symptoms like dizziness or tingling in your arms?
+Patient: No dizziness, but my shoulders feel very stiff.
+Doctor: Okay. Based on what you're saying, it sounds like the muscle strain from the whiplash is still significant. I think we should adjust your treatment plan.
+Patient: What do you suggest? I just want to get back to work.
+Doctor: I'm going to refer you for physiotherapy sessions. I’d effectively recommend starting with twice a week. I'll also switch you to a slightly stronger anti-inflammatory.
+Patient: That sounds reliable. I feel reassured knowing we have a new plan.
+Doctor: Good. I expect with the physiotherapy, you should see significant improvement within 4 to 6 weeks.
+Patient: Phew, that's a relief. Thank you, Doctor.
+Doctor: You're welcome, Janet. Let's schedule a follow-up in two weeks to see how the physio is going.
+Patient: Okay, I'll book it on my way out. Thanks again.
